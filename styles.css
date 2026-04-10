@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 24px;
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.hint {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+#text {
+  max-height: 240px;
+  overflow-y: auto;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.word {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 4px;
+}
+
+.word input {
+  transform: scale(1.2);
+  margin-left: 4px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background: #1a73e8;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9bbcf5;
+  cursor: not-allowed;
+}
+
+#successScreen {
+  display: none;
+  text-align: center;
+  animation: fadeInScale 0.6s ease forwards;
+}
+
+#successScreen h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+#successScreen p {
+  font-size: 15px;
+  color: #444;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
